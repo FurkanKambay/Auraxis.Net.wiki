@@ -20,14 +20,14 @@
 
 ## Easy to implement
 
-- `c:sort`
-- `c:limit`
-- `c:limitPerDB`
-- `c:start`
-- `c:timing` (probably as out parameter)
-- `c:exactMatchFirst`
-- `c:distinct` (as a separate method like `GetDistinctValues<T>()`?)
-- `c:retry`
+- [ ] `c:sort`
+- [ ] `c:limit`
+- [ ] `c:limitPerDB`
+- [ ] `c:start`
+- [ ] `c:timing` (probably as out parameter)
+- [ ] `c:exactMatchFirst`
+- [ ] `c:distinct` (as a separate method like `GetDistinctValues<T>()`?)
+- [ ] `c:retry`
 
 ## Harder to implement
 
@@ -35,6 +35,6 @@
 - `c:resolve` (have a plan)
 
 ## Too hard to implement (any ideas are welcome)
-- `c:show`
-- `c:hide`
-- `c:join`
+- `c:show` (no need?)
+- `c:hide` (no need?)
+- `c:join` (some parts might work)
