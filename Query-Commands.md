@@ -21,9 +21,9 @@
 ## Easy to implement
 
 - [ ] `c:sort`
-- [ ] `c:limit`
-- [ ] `c:limitPerDB`
-- [ ] `c:start`
+- [x] `c:limit`
+- [x] `c:limitPerDB`
+- [x] `c:start`
 - [ ] `c:timing` (probably as out parameter)
 - [ ] `c:exactMatchFirst`
 - [ ] `c:distinct` (as a separate method like `GetDistinctValues<T>()`?)
