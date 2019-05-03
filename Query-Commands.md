@@ -24,7 +24,7 @@
 - [x] `c:limit`
 - [x] `c:limitPerDB`
 - [x] `c:start`
-- [ ] `c:timing` (probably as out parameter)
+- [ ] `c:timing` (union return? add to classes?)
 - [ ] `c:exactMatchFirst`
 - [ ] `c:distinct` (as a separate method like `GetDistinctValues<T>()`?)
 - [ ] `c:retry`
