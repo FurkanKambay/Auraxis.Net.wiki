@@ -1,4 +1,4 @@
-# Query Commands
+## Descriptions
 
 - `c:show` - Only include provided fields
 - `c:hide` - Exclude provided fields
