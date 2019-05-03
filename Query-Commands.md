@@ -28,13 +28,13 @@
 - [ ] `c:exactMatchFirst`
 - [ ] `c:distinct` (as a separate method like `GetDistinctValues<T>()`?)
 - [ ] `c:retry`
+- [ ] `c:has`
 
 ## Harder to implement
 
-- `c:has` (using a static class with field names?)
+- `c:show` (via `Select`, caller creates an anonymous object)
 - `c:resolve` (have a plan)
 
 ## Too hard to implement (any ideas are welcome)
-- `c:show` (no need?)
 - `c:hide` (no need?)
 - `c:join` (some parts might work)
