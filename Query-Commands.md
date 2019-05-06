@@ -20,7 +20,7 @@
 
 ## Easy to implement
 
-- [ ] `c:sort`
+- [x] `c:sort`
 - [x] `c:limit`
 - [x] `c:limitPerDB`
 - [x] `c:start`
@@ -28,7 +28,7 @@
 - [ ] `c:exactMatchFirst`
 - [ ] `c:distinct` (as a separate method like `GetDistinctValues<T>()`?)
 - [ ] `c:retry`
-- [ ] `c:has`
+- [x] `c:has`
 
 ## Harder to implement
 
