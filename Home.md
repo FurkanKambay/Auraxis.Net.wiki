@@ -16,12 +16,12 @@ var query = Auraxis.PC.Query<Character>()
     .Where(c => c.BattleRank.Value).IsGreaterThanOrEqualTo(10)
     .OrderByDescending(c => c.BattleRank.Value)
     .Skip(5)
-    .TakePerDatabase(10);
+    .TakePerDatabase(2);
 
 var result = await query.GetAsync();
 ```
 
-Requested URL: [link](https://census.daybreakgames.com/s:AuraxisNet/get/ps2:v2/character?c:has=daily_ribbon.date&name.first=*red&c:exactMatchFirst=False&battle_rank.value=]10&c:sort=battle_rank.value:-1&c:start=5&c:limitPerDB=10)
+Requested URL: [link](https://census.daybreakgames.com/s:AuraxisNet/get/ps2:v2/character?c:has=daily_ribbon.date&name.first=*red&c:exactMatchFirst=False&battle_rank.value=]10&c:sort=battle_rank.value:-1&c:start=5&c:limitPerDB=2)
 
 ```
 https://census.daybreakgames.com/s:AuraxisNet/get/ps2:v2/character
@@ -31,5 +31,5 @@ https://census.daybreakgames.com/s:AuraxisNet/get/ps2:v2/character
 &battle_rank.value=]10
 &c:sort=battle_rank.value:-1
 &c:start=5
-&c:limitPerDB=10
+&c:limitPerDB=2
 ```
